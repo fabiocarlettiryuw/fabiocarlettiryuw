@@ -1,10 +1,87 @@
-- 👋 Hi, I’m ryuw
-- 👀 I’m interested in Security IT and OpenSource
-- 🌱 I’m currently learning ...cybersecurity analyst
-- 💞️ I’m looking to collaborate on Opensource and free software
-- 📫 How to reach me ...
+# Fabio Carletti aka Ryuw
 
-<!---
-fabiocarlettiryuw/fabiocarlettiryuw is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+    .----------------------------------------------------------------------.
+    | (x) (-) (+)                     ryuw                                 |
+    |----------------------------------------------------------------------|
+    |                                                                      |
+    |    ___ _   ___ ___ ___     ___   _   ___ _    ___ _____ _____ ___    |
+    |   | __/_\ | _ )_ _/ _ \   / __| /_\ | _ \ |  | __|_   _|_   _|_ _|   |
+    |   | _/ _ \| _ \| | (_) | | (__ / _ \|   / |__| _|  | |   | |  | |    |
+    |   |_/_/ \_\___/___\___/   \___/_/ \_\_|_\____|___| |_|   |_| |___|   |
+    |                                                           aka Ryuw   |
+    |                                                                      |
+    | $ whoami                                                             |
+    | cybersecurity by profession, Linux and open source by passion        |
+    |                                                                      |
+    '----------------------------------------------------------------------'
+
+**Pentester Lead · Cybersecurity consultant and trainer · Digital forensics**
+
+Cybersecurity is my job and my passion. GNU/Linux and open source are how I live
+it every day.
+
+I have spent more than 20 years in this field: testing systems, running SOC
+operations, designing security and advising the people who have to decide. After
+all this time I still like taking things apart to see how they work, and then
+explaining it to someone else.
+
+## Why open source
+
+I trust what I can read, check and improve. That is why I publish my tools,
+write guides that anyone can follow at home, and keep old PCs working with
+Debian instead of throwing them away. Knowledge that is shared makes everyone
+harder to attack.
+
+## What I do
+
+- **Offensive security:** penetration testing and vulnerability management.
+- **Digital forensics:** technical consultant for the parties in legal cases
+  (in Italy, *consulente tecnico di parte*).
+- **Governance:** ISO/IEC 27001 and CISO-level advisory.
+- **Training:** courses on cybersecurity and GNU/Linux.
+
+## Open source projects
+
+| Project | What it is |
+|---|---|
+| [SecDebDroneOS](https://github.com/fabiocarlettiryuw/secdebdroneos) | Debian-based live distribution for drone and UAV security |
+| [WebForensicPage](https://github.com/fabiocarlettiryuw/WebForensicPage) | Forensic capture of web pages and chats, with hashes, timestamps and a report |
+| [Clessidra](https://github.com/fabiocarlettiryuw/clessidra) | Firefox extension for group chats that vanish when you close them |
+| [FabioBlock](https://github.com/fabiocarlettiryuw/fabioblock) | Ad and tracker blocker for Firefox, built on the Ghostery engine |
+| [cyber-wordlists-lab](https://github.com/fabiocarlettiryuw/cyber-wordlists-lab) | Password wordlists for labs and training |
+| [sqli-injection-wordlists](https://github.com/fabiocarlettiryuw/sqli-injection-wordlists) | Detection-only SQL injection wordlists for authorized tests |
+
+## Writing
+
+- **Guides, in Italian:** [home security lab with Debian](https://guide.debianizzati.org/index.php/Laboratorio_domestico_di_sicurezza_informatica_con_Debian)
+  and [an old PC as a NAS with post-quantum SSH](https://guide.debianizzati.org/index.php/NAS_con_SFTP,_SSH_post-quantistico_e_backup).
+- **Articles:** ICT Security Magazine and Paged Out!, on topics such as
+  Tailscale, SecBSD, CSI-Linux, IPFire and Wireshark.
+
+## Education and certifications
+
+- **Education:** Ph.D. in Cybersecurity & AI and master's degree in ML & AI
+  Engineering, Università Leonardo Da Vinci. Now completing a master's degree in
+  Criminology and Forensic Sciences.
+- **Security:** CompTIA CySA+, EXIN ISO/IEC 27001, EXIN Privacy & Data Protection.
+- **Linux and systems:** CompTIA Linux+ and Tech+, LPI, Zyxel ZCNA and ZCNE.
+- **Cloud and services:** EXIN DevOps, EXIN Cloud Computing, ITIL v5.
+- **Member of:** CLUSIT, AICIS, ANCRIM.
+
+## Get involved
+
+I am working on the next release of SecDebDroneOS and I am looking for testers
+and contributors, especially on drones, digital forensics and Firefox
+extensions. Issues and pull requests are welcome, in English or Italian.
+
+## In italiano
+
+La sicurezza informatica è il mio lavoro e la mia passione, GNU/Linux e l'open
+source sono il modo in cui la vivo ogni giorno. Da oltre 20 anni mi occupo di
+penetration test, SOC, informatica forense, consulenza e formazione. Pubblico
+strumenti e guide perché credo che la conoscenza condivisa renda tutti più
+sicuri.
+
+## Contacts
+
+[LinkedIn](https://www.linkedin.com/in/fabio-carletti-ryuw/) · [fabiocarletti.it](https://fabiocarletti.it)
