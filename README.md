@@ -64,7 +64,7 @@ harder to attack.
   Engineering, Università Leonardo Da Vinci. Now completing a master's degree in
   Criminology and Forensic Sciences.
 - **Security:** CompTIA CySA+, EXIN ISO/IEC 27001, EXIN Privacy & Data Protection.
-- **Linux and systems:** CompTIA Linux+ and Tech+, LPI, Zyxel ZCNA and ZCNE.
+- **Linux and systems:** CompTIA Linux+ and Tech+, LPI Linux Essentials, Zyxel ZCNA and ZCNE.
 - **Cloud and services:** EXIN DevOps, EXIN Cloud Computing, ITIL v5.
 - **Member of:** CLUSIT, AICIS, ANCRIM.
 
