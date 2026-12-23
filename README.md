@@ -46,6 +46,7 @@ harder to attack.
 |---|---|
 | [SecDebDroneOS](https://github.com/fabiocarlettiryuw/secdebdroneos) | Debian-based live distribution for drone and UAV security |
 | [WebForensicPage](https://github.com/fabiocarlettiryuw/WebForensicPage) | Forensic capture of web pages and chats, with hashes, timestamps and a report |
+| [Vedetta LAN](https://github.com/fabiocarlettiryuw/vedetta-lan) | Home network lookout: nmap plus a local AI agent, strictly read-only |
 | [Clessidra](https://github.com/fabiocarlettiryuw/clessidra) | Firefox extension for group chats that vanish when you close them |
 | [FabioBlock](https://github.com/fabiocarlettiryuw/fabioblock) | Ad and tracker blocker for Firefox, built on the Ghostery engine |
 | [cyber-wordlists-lab](https://github.com/fabiocarlettiryuw/cyber-wordlists-lab) | Password wordlists for labs and training |
