@@ -75,9 +75,13 @@ harder to attack.
 - **Education:** Ph.D. in Cybersecurity & AI and master's degree in ML & AI
   Engineering, Università Leonardo Da Vinci. Now completing a master's degree in
   Criminology and Forensic Sciences.
-- **Security:** CompTIA CySA+, EXIN ISO/IEC 27001, EXIN Privacy & Data Protection.
+- **Security:** CompTIA CySA+, EXIN ISO/IEC 27001, EXIN Privacy & Data Protection,
+  EIPASS IT Security, EIPASS Cybercrimes (computer crime law).
 - **Linux and systems:** CompTIA Linux+ and Tech+, LPI Linux Essentials, Zyxel ZCNA and ZCNE.
 - **Cloud and services:** EXIN DevOps, EXIN Cloud Computing, ITIL v5.
+- **AI and agile:** EXIN BCS Artificial Intelligence Foundation (AIF),
+  Agile Scrum Master.
+- **English:** C1 level, ESaT Malta.
 - **Member of:** CLUSIT, AICIS, ANCRIM.
 
 ## Get involved
