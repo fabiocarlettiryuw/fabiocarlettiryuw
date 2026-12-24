@@ -68,7 +68,7 @@ harder to attack.
     [VeraCrypt](https://www.ictsecuritymagazine.com/articoli/veracrypt-crittografia-for-paranoid-people/),
     [ProxyChains with Firefox](https://www.ictsecuritymagazine.com/articoli/webanon-con-proxychain-e-firefox/),
     [online anonymity](https://www.ictsecuritymagazine.com/articoli/strumenti-la-privacy-lanonimato-online/).
-- **Also in:** Paged Out!
+- **Also in:** [Paged Out!](https://pagedout.institute/)
 
 ## Education and certifications
 
