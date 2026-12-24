@@ -56,8 +56,19 @@ harder to attack.
 
 - **Guides, in Italian:** [home security lab with Debian](https://guide.debianizzati.org/index.php/Laboratorio_domestico_di_sicurezza_informatica_con_Debian)
   and [an old PC as a NAS with post-quantum SSH](https://guide.debianizzati.org/index.php/NAS_con_SFTP,_SSH_post-quantistico_e_backup).
-- **Articles:** ICT Security Magazine and Paged Out!, on topics such as
-  Tailscale, SecBSD, CSI-Linux, IPFire and Wireshark.
+- **Articles, in Italian:** I write for
+  [ICT Security Magazine](https://www.ictsecuritymagazine.com/author/fabio-carletti-aka-ryuw/).
+  - *Security tools:* [OWASP ZAP](https://www.ictsecuritymagazine.com/articoli/zap-attack-web-app/),
+    [honeypots](https://www.ictsecuritymagazine.com/articoli/honeypot-barattoli-di-miele-per-cracker/),
+    [Wireshark](https://www.ictsecuritymagazine.com/notizie/wireshark-2-6-3-lo-sniffer-per-professionisti/).
+  - *Distributions:* [SecBSD](https://www.ictsecuritymagazine.com/articoli/secbsd-distro-for-security-specialist/),
+    [CSI Linux](https://www.ictsecuritymagazine.com/articoli/csi-linux-una-distro-linux-per-le-investigazioni-online/),
+    [IPFire](https://www.ictsecuritymagazine.com/articoli/ipfire-routerfirewall-ips/).
+  - *Privacy and encryption:* [Tailscale](https://www.ictsecuritymagazine.com/articoli/tailscale-vpn-open-source/),
+    [VeraCrypt](https://www.ictsecuritymagazine.com/articoli/veracrypt-crittografia-for-paranoid-people/),
+    [ProxyChains with Firefox](https://www.ictsecuritymagazine.com/articoli/webanon-con-proxychain-e-firefox/),
+    [online anonymity](https://www.ictsecuritymagazine.com/articoli/strumenti-la-privacy-lanonimato-online/).
+- **Also in:** Paged Out!
 
 ## Education and certifications
 
