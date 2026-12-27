@@ -56,6 +56,7 @@ harder to attack.
 | [SecDebDroneOS](https://github.com/fabiocarlettiryuw/secdebdroneos) | Debian-based live distribution for drone and UAV security |
 | [TuxLifeguard](https://github.com/fabiocarlettiryuw/tuxlifeguard) | Debian-based rescue live system for Linux and Windows PCs: boot repair, data recovery, passwords and an experimental read-only forensic mode |
 | [WebForensicPage](https://github.com/fabiocarlettiryuw/WebForensicPage) | Forensic capture of web pages and chats, with hashes, timestamps and a report |
+| [Lanterna](https://github.com/fabiocarlettiryuw/lanterna-av) | Free malware scanner for Windows 11 and Linux with a simple interface, built on ClamAV and YARA |
 | [Vedetta LAN](https://github.com/fabiocarlettiryuw/vedetta-lan) | Home network lookout: nmap plus a local AI agent, strictly read-only |
 | [Clessidra](https://github.com/fabiocarlettiryuw/clessidra) | Firefox extension for group chats that vanish when you close them |
 | [FabioBlock](https://github.com/fabiocarlettiryuw/fabioblock) | Ad and tracker blocker for Firefox, built on the Ghostery engine |
@@ -96,8 +97,9 @@ harder to attack.
 
 ## Get involved
 
-I am working on the next release of SecDebDroneOS and I am looking for testers
-and contributors, especially on drones, digital forensics and Firefox
+I am working on the next release of SecDebDroneOS and on the first ISO of
+TuxLifeguard, and I am looking for testers and contributors: people who can try
+them on real PCs, and anyone into drones, digital forensics or Firefox
 extensions. Issues and pull requests are welcome, in English or Italian.
 
 ## In italiano
