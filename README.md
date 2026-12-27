@@ -54,6 +54,7 @@ harder to attack.
 | Project | What it is |
 |---|---|
 | [SecDebDroneOS](https://github.com/fabiocarlettiryuw/secdebdroneos) | Debian-based live distribution for drone and UAV security |
+| [TuxLifeguard](https://github.com/fabiocarlettiryuw/tuxlifeguard) | Debian-based rescue live system for Linux and Windows PCs: boot repair, data recovery, passwords and an experimental read-only forensic mode |
 | [WebForensicPage](https://github.com/fabiocarlettiryuw/WebForensicPage) | Forensic capture of web pages and chats, with hashes, timestamps and a report |
 | [Vedetta LAN](https://github.com/fabiocarlettiryuw/vedetta-lan) | Home network lookout: nmap plus a local AI agent, strictly read-only |
 | [Clessidra](https://github.com/fabiocarlettiryuw/clessidra) | Firefox extension for group chats that vanish when you close them |
@@ -86,7 +87,7 @@ harder to attack.
   Criminology and Forensic Sciences.
 - **Security:** CompTIA CySA+, EXIN ISO/IEC 27001, EXIN Privacy & Data Protection,
   EIPASS IT Security, EIPASS Cybercrimes (computer crime law).
-- **Linux and systems:** CompTIA Linux+ and Tech+, LPI Linux Essentials, Zyxel ZCNA and ZCNE.
+- **Linux and systems:** CompTIA Linux+ and Tech+, Zyxel ZCNA and ZCNE.
 - **Cloud and services:** EXIN DevOps, EXIN Cloud Computing, ITIL v5.
 - **AI and agile:** EXIN BCS Artificial Intelligence Foundation (AIF),
   Agile Scrum Master.
