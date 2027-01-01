@@ -55,6 +55,7 @@ harder to attack.
 |---|---|
 | [SecDebDroneOS](https://github.com/fabiocarlettiryuw/secdebdroneos) | Debian-based live distribution for drone and UAV security |
 | [TuxLifeguard](https://github.com/fabiocarlettiryuw/tuxlifeguard) | Debian-based rescue live system for Linux and Windows PCs: boot repair, data recovery, passwords and an experimental read-only forensic mode |
+| [Vespaio](https://github.com/fabiocarlettiryuw/vespaio) | Debian-based honeypot and honeynet ISO for virtual machines, for training labs and small businesses |
 | [WebForensicPage](https://github.com/fabiocarlettiryuw/WebForensicPage) | Forensic capture of web pages and chats, with hashes, timestamps and a report |
 | [Lanterna](https://github.com/fabiocarlettiryuw/lanterna-av) | Free malware scanner for Windows 11 and Linux with a simple interface, built on ClamAV and YARA |
 | [Ascoltario](https://github.com/fabiocarlettiryuw/ascoltario) | Android app that searches what is said in a video and starts playing from that sentence, with a synced transcript and timestamped notes. Also in [my F-Droid catalogue](https://fabiocarlettiryuw.github.io/fdroid/) |
