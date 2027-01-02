@@ -51,6 +51,8 @@ harder to attack.
 
 ## Open source projects
 
+Every project page is available in English and Italian.
+
 | Project | What it is |
 |---|---|
 | [SecDebDroneOS](https://github.com/fabiocarlettiryuw/secdebdroneos) | Debian-based live distribution for drone and UAV security |
@@ -75,8 +77,13 @@ harder to attack.
 - **[IPFire](https://bugzilla.ipfire.org/show_bug.cgi?id=15221)** (firewall
   distribution): tested the new TLS settings of the web interface, with
   post-quantum key exchange, on a running system and with real browsers.
+- **[OpenVPN](https://gerrit.openvpn.net/c/openvpn/+/2466)**: tested a proposed
+  change that tells scripts which key exchange each client uses, including
+  post-quantum ones. Reported a reproducible defect with a suggested fix. In review.
 - **[ZAP](https://www.zaproxy.org/evangelists/)** (Zed Attack Proxy): I am one of
   the ZAP Evangelists.
+- **[ForensicsTools](https://github.com/mesquidar/ForensicsTools/pull/35)** (list
+  of free forensic tools): added WebForensicPage. Merged.
 - **[Debianizzati](https://guide.debianizzati.org/)** (Italian Debian community):
   author of the guides listed below.
 
