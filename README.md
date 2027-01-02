@@ -67,6 +67,7 @@ Every project page is available in English and Italian.
 | [Clessidra](https://github.com/fabiocarlettiryuw/clessidra) | Firefox extension for group chats that vanish when you close them |
 | [Fabio C. aka ryuw adBlock](https://github.com/fabiocarlettiryuw/fabioblock) | Ad and tracker blocker for Firefox, built on the Ghostery engine |
 | [cyber-wordlists-lab](https://github.com/fabiocarlettiryuw/cyber-wordlists-lab) | Password wordlists for labs and training |
+| [cyber-brute](https://github.com/fabiocarlettiryuw/cyber-brute) | Interactive launcher for nmap brute-force using the cyber-wordlists-lab wordlists, for authorized tests |
 | [sqli-injection-wordlists](https://github.com/fabiocarlettiryuw/sqli-injection-wordlists) | Detection-only SQL injection wordlists for authorized tests |
 
 ## Contributions to other projects
