@@ -67,8 +67,9 @@ harder to attack.
 
 ## Writing
 
-- **Guides, in Italian:** [home security lab with Debian](https://guide.debianizzati.org/index.php/Laboratorio_domestico_di_sicurezza_informatica_con_Debian)
-  and [an old PC as a NAS with post-quantum SSH](https://guide.debianizzati.org/index.php/NAS_con_SFTP,_SSH_post-quantistico_e_backup).
+- **Guides, in Italian:** [home security lab with Debian](https://guide.debianizzati.org/index.php/Laboratorio_domestico_di_sicurezza_informatica_con_Debian),
+  [an old PC as a NAS with post-quantum SSH](https://guide.debianizzati.org/index.php/NAS_con_SFTP,_SSH_post-quantistico_e_backup)
+  and [rootless containers with Podman on Debian, security first](https://guide.debianizzati.org/index.php/Podman).
 - **Articles, in Italian:** I write for
   [ICT Security Magazine](https://www.ictsecuritymagazine.com/author/fabio-carletti-aka-ryuw/).
   - *Security tools:* [OWASP ZAP](https://www.ictsecuritymagazine.com/articoli/zap-attack-web-app/),
