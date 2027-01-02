@@ -59,17 +59,34 @@ harder to attack.
 | [WebForensicPage](https://github.com/fabiocarlettiryuw/WebForensicPage) | Forensic capture of web pages and chats, with hashes, timestamps and a report |
 | [Lanterna](https://github.com/fabiocarlettiryuw/lanterna-av) | Free malware scanner for Windows 11 and Linux with a simple interface, built on ClamAV and YARA |
 | [Ascoltario](https://github.com/fabiocarlettiryuw/ascoltario) | Android app that searches what is said in a video and starts playing from that sentence, with a synced transcript and timestamped notes. Also in [my F-Droid catalogue](https://fabiocarlettiryuw.github.io/fdroid/) |
+| [nmap-medical-discover](https://github.com/fabiocarlettiryuw/nmap-medical-discover) | Nmap script that finds medical devices on a network (DICOM, HL7/MLLP), for authorized checks in hospitals |
+| [luks2-recupero-pq](https://github.com/fabiocarlettiryuw/luks2-recupero-pq) | Post-quantum recovery of LUKS2 disks for companies: credentials encrypted with age, LUKS left untouched. Experimental |
 | [Vedetta LAN](https://github.com/fabiocarlettiryuw/vedetta-lan) | Home network lookout: nmap plus a local AI agent, strictly read-only |
 | [Clessidra](https://github.com/fabiocarlettiryuw/clessidra) | Firefox extension for group chats that vanish when you close them |
 | [Fabio C. aka ryuw adBlock](https://github.com/fabiocarlettiryuw/fabioblock) | Ad and tracker blocker for Firefox, built on the Ghostery engine |
 | [cyber-wordlists-lab](https://github.com/fabiocarlettiryuw/cyber-wordlists-lab) | Password wordlists for labs and training |
 | [sqli-injection-wordlists](https://github.com/fabiocarlettiryuw/sqli-injection-wordlists) | Detection-only SQL injection wordlists for authorized tests |
 
+## Contributions to other projects
+
+- **[fwknop](https://github.com/mrash/fwknop/pull/395)** (Single Packet
+  Authorization): fix for GPG mode with Curve25519 encryption keys, tested with
+  real keys. Pull request open, under review.
+- **[IPFire](https://bugzilla.ipfire.org/show_bug.cgi?id=15221)** (firewall
+  distribution): tested the new TLS settings of the web interface, with
+  post-quantum key exchange, on a running system and with real browsers.
+- **[ZAP](https://www.zaproxy.org/evangelists/)** (Zed Attack Proxy): I am one of
+  the ZAP Evangelists.
+- **[Debianizzati](https://guide.debianizzati.org/)** (Italian Debian community):
+  author of the guides listed below.
+
 ## Writing
 
-- **Guides, in Italian:** [home security lab with Debian](https://guide.debianizzati.org/index.php/Laboratorio_domestico_di_sicurezza_informatica_con_Debian),
-  [an old PC as a NAS with post-quantum SSH](https://guide.debianizzati.org/index.php/NAS_con_SFTP,_SSH_post-quantistico_e_backup)
-  and [rootless containers with Podman on Debian, security first](https://guide.debianizzati.org/index.php/Podman).
+- **Guides, in Italian, on the Debianizzati wiki:**
+  - [Honeypots in plain words: what you learn by watching attackers](https://guide.debianizzati.org/index.php/Honeypot:_che_cosa_si_impara_osservando_chi_attacca)
+  - [Rootless containers with Podman on Debian, security first](https://guide.debianizzati.org/index.php/Podman)
+  - [Home security lab with Debian](https://guide.debianizzati.org/index.php/Laboratorio_domestico_di_sicurezza_informatica_con_Debian)
+  - [An old PC as a NAS with post-quantum SSH](https://guide.debianizzati.org/index.php/NAS_con_SFTP,_SSH_post-quantistico_e_backup)
 - **Articles, in Italian:** I write for
   [ICT Security Magazine](https://www.ictsecuritymagazine.com/author/fabio-carletti-aka-ryuw/).
   - *Security tools:* [OWASP ZAP](https://www.ictsecuritymagazine.com/articoli/zap-attack-web-app/),
